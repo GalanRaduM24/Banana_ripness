@@ -1,0 +1,6 @@
+model,device,ms_per_img
+1d. Handcrafted + XGBoost,"CPU, 1 thread",4.19621766408888
+2. CNN from scratch,"CPU, 1 thread",15.472908000010648
+3. ResNet-18 fine-tuned (ImageNet),"CPU, 1 thread",36.98238799999672
+2. CNN from scratch,"GPU, batched",0.17616459074708984
+3. ResNet-18 fine-tuned (ImageNet),"GPU, batched",0.28309252669054347
